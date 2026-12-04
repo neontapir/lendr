@@ -1,0 +1,17 @@
+version: 2
+
+# The Java side (Spring Boot 2.0, JUnit platform 1.0) is a 2018 scaffold; updating it would be all noise.
+# Patch and minor PRs are merged by .github/workflows/dependabot-auto-merge.yml.
+updates:
+  - package-ecosystem: bundler
+    directory: /ruby
+    schedule:
+      interval: weekly
+    groups:
+      bundler:
+        patterns: ["*"]
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
